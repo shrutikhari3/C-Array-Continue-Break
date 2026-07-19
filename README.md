@@ -169,7 +169,7 @@ After completing this project, you will be able to:
 
 # 👨‍💻 Author
 
-**Khari**
+
 
 🌱 Learning C Programming one project at a time.
 ⭐ If you found this project helpful, consider giving it a star!
